@@ -1,0 +1,11 @@
+/etc/mtab
+/etc/resolv.conf
+/etc/hosts
+/etc/hostname
+/etc/machine-id
+/etc/adjtime
+/etc/ld.so.cache
+/etc/ssh/ssh_host_*
+/etc/NetworkManager/system-connections/*
+/etc/cups/subscriptions.conf.
+/etc/cups/subscriptions.conf.O

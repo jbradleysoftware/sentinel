@@ -1,0 +1,10 @@
+# Runtime Logs
+logs/*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# OS / editor noise
+.DS_Store
+.vscode/
